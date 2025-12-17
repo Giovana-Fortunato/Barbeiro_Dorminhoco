@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="590.0" prefWidth="830.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ControllerTela2">
+   <children>
+      <ImageView fitHeight="700.0" fitWidth="830.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../imagens/tela2.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="bttFechaTela2" layoutX="763.0" layoutY="16.0" mnemonicParsing="false" onAction="#bttFechaTela2" opacity="0.0" prefHeight="52.0" prefWidth="53.0" text="fechatela2" />
+      <Button fx:id="bttRecomecar" layoutX="698.0" layoutY="16.0" mnemonicParsing="false" onAction="#bttRecomecar" opacity="0.0" prefHeight="52.0" prefWidth="53.0" text="reset" />
+      <Button fx:id="bttVoltarTela1" layoutX="635.0" layoutY="16.0" mnemonicParsing="false" onAction="#bttVoltarTela1" opacity="0.0" prefHeight="52.0" prefWidth="53.0" text="voltaTela1" />
+      <Button fx:id="bttPause" layoutX="570.0" layoutY="19.0" mnemonicParsing="false" onAction="#bttPause" opacity="0.0" prefHeight="52.0" prefWidth="53.0" text="pause" />
+      
+      <Slider fx:id="sliderCabeleleira" layoutX="74.0" layoutY="42.0" prefHeight="15.0" prefWidth="94.0" min="500" max="5000" value="2750"/>
+      <Slider fx:id="sliderCliente" layoutX="249.0" layoutY="42.0" prefHeight="15.0" prefWidth="94.0" min="500" max="5000" value="2750"/>
+      
+      <ImageView fx:id="cliente1" fitHeight="196.0" fitWidth="200.0" layoutX="246.0" layoutY="250.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/cliente.png" /></image>
+      </ImageView>
+      <ImageView fx:id="cliente2" fitHeight="196.0" fitWidth="200.0" layoutX="206.0" layoutY="284.0" pickOnBounds="true" preserveRatio="true" visible="false">
+          <image><Image url="@../imagens/cliente.png" /></image>
+      </ImageView>
+      <ImageView fx:id="cliente3" fitHeight="196.0" fitWidth="200.0" layoutX="168.0" layoutY="317.0" pickOnBounds="true" preserveRatio="true" visible="false">
+          <image><Image url="@../imagens/cliente.png" /></image>
+      </ImageView>
+      <ImageView fx:id="cliente4" fitHeight="196.0" fitWidth="200.0" layoutX="121.0" layoutY="348.0" pickOnBounds="true" preserveRatio="true" visible="false">
+          <image><Image url="@../imagens/cliente.png" /></image>
+      </ImageView>
+      <ImageView fx:id="cliente5" fitHeight="227.0" fitWidth="232.0" layoutX="55.0" layoutY="367.0" pickOnBounds="true" preserveRatio="true" visible="false">
+          <image><Image url="@../imagens/cliente.png" /></image>
+      </ImageView>
+      <ImageView fx:id="clienteEmPe1" fitHeight="227.0" fitWidth="200.0" layoutX="264.0" layoutY="267.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/cliente.png" /></image>
+      </ImageView>
+      <ImageView fx:id="clienteEmPe2" fitHeight="227.0" fitWidth="200.0" layoutX="243.0" layoutY="303.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/cliente.png" /></image>
+      </ImageView>
+      <ImageView fx:id="clienteEmPe3" fitHeight="227.0" fitWidth="200.0" layoutX="196.0" layoutY="346.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/cliente.png" /></image>
+      </ImageView>
+      <ImageView fx:id="clienteEmPe4" fitHeight="227.0" fitWidth="200.0" layoutX="157.0" layoutY="381.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/cliente.png" /></image>
+      </ImageView>
+      <ImageView fx:id="clienteEmPe5" fitHeight="227.0" fitWidth="200.0" layoutX="119.0" layoutY="403.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/cliente.png" /></image>
+      </ImageView>
+      <ImageView fx:id="cabeleleiraAcordada" fitHeight="329.0" fitWidth="547.0" layoutX="337.0" layoutY="265.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/cabeleleiraAcordada.png" /></image>
+      </ImageView>
+      <ImageView fx:id="clienteSentada" fitHeight="342.0" fitWidth="337.0" layoutX="485.0" layoutY="186.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/clienteSentada.png" /></image>
+      </ImageView>
+      <ImageView fx:id="cabeleleiraDormindo" fitHeight="351.0" fitWidth="352.0" layoutX="501.0" layoutY="172.0" pickOnBounds="true" preserveRatio="true" visible="true">
+         <image><Image url="@../imagens/cabeleleiraDormindo.png" /></image>
+      </ImageView>
+      <ImageView fx:id="clientePronta1" fitHeight="337.0" fitWidth="533.0" layoutX="508.0" layoutY="261.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/clientePronta1.png" /></image>
+      </ImageView>
+      <ImageView fx:id="clientePronta2" fitHeight="364.0" fitWidth="351.0" layoutX="486.0" layoutY="261.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/clientePronta2.png" /></image>
+      </ImageView>
+      <ImageView fx:id="clientePronta3" fitHeight="417.0" fitWidth="351.0" layoutX="493.0" layoutY="251.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/clientePronta3.png" /></image>
+      </ImageView>
+      <ImageView fx:id="clienteFalando" fitHeight="171.0" fitWidth="200.0" layoutX="357.0" layoutY="232.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image><Image url="@../imagens/clienteFalando.png" /></image>
+      </ImageView>
+   </children>
+</AnchorPane>
